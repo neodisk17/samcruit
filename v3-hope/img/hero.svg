@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 840" preserveAspectRatio="xMidYMid slice" role="img"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1917"/><stop offset=".55" stop-color="#4a2f1d"/><stop offset="1" stop-color="#e98332"/></linearGradient><radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3df"/><stop offset=".6" stop-color="#ffc999"/><stop offset="1" stop-color="#e98332" stop-opacity="0"/></radialGradient><style>
+.rise{animation:rise 7s ease-in-out infinite alternate}@keyframes rise{from{transform:translateY(40px)}to{transform:translateY(-14px)}}
+.glow{animation:gl 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes gl{50%{transform:scale(1.12);opacity:.8}}
+.ray{animation:ray 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes ray{50%{opacity:.25}}
+.tw{animation:tw 3.2s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+.walk{animation:walk 6s ease-in-out infinite alternate}@keyframes walk{from{transform:translate(0,0)}to{transform:translate(70px,-70px)}}
+.bird{animation:bd 5s ease-in-out infinite}@keyframes bd{50%{transform:translate(18px,-10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="800" height="840" fill="url(#sky)"/>
+<g fill="#ffe3c2"><circle class="tw" cx="90" cy="90" r="3"/><circle class="tw" style="animation-delay:-1s" cx="250" cy="150" r="2.5"/><circle class="tw" style="animation-delay:-2s" cx="520" cy="70" r="3"/><circle class="tw" style="animation-delay:-.5s" cx="690" cy="170" r="2.5"/><circle class="tw" style="animation-delay:-1.6s" cx="380" cy="40" r="2"/></g>
+<g class="rise"><circle class="glow" cx="400" cy="520" r="250" fill="url(#sun)"/><circle cx="400" cy="520" r="120" fill="#fff3df"/><circle cx="400" cy="520" r="150" fill="none" stroke="#fff3df" stroke-width="2" opacity=".4"/></g>
+<g stroke="#ffe3c2" stroke-width="3" stroke-linecap="round" opacity=".5"><path class="ray" d="M400 300V220"/><path class="ray" style="animation-delay:-1s" d="M270 340L220 280"/><path class="ray" style="animation-delay:-2s" d="M530 340L580 280"/><path class="ray" style="animation-delay:-3s" d="M190 440L110 410"/><path class="ray" style="animation-delay:-4s" d="M610 440L690 410"/></g>
+<g fill="none" stroke="#141210" stroke-width="4" stroke-linecap="round" class="bird"><path d="M120 250q14-16 28 0q14-16 28 0"/><path d="M590 210q10-12 20 0q10-12 20 0"/></g>
+<path d="M0 640C140 590 240 650 400 610S660 560 800 610V840H0Z" fill="#2b2118"/>
+<path d="M0 700C160 660 300 720 460 690S700 650 800 690V840H0Z" fill="#141210"/>
+<g fill="#e98332"><rect x="150" y="610" width="70" height="14" rx="4"/><rect x="235" y="580" width="70" height="14" rx="4" opacity=".9"/><rect x="320" y="550" width="70" height="14" rx="4" opacity=".8"/><rect x="405" y="520" width="70" height="14" rx="4" opacity=".7"/><rect x="490" y="490" width="70" height="14" rx="4" opacity=".6"/></g>
+<g class="walk"><circle cx="170" cy="560" r="14" fill="#fcefe0"/><path d="M170 576v44M170 590l-16 18M170 590l16 14M170 620l-12 24M170 620l12 24" stroke="#fcefe0" stroke-width="8" stroke-linecap="round" fill="none"/><rect x="176" y="582" width="20" height="26" rx="5" fill="#e98332"/></g>
+<g fill="#141210" opacity=".9"><rect x="40" y="560" width="46" height="120"/><rect x="92" y="590" width="36" height="90"/><rect x="660" y="540" width="50" height="140"/><rect x="716" y="580" width="40" height="100"/></g>
+<g fill="#e98332" opacity=".8"><rect class="tw" x="52" y="575" width="8" height="8"/><rect class="tw" style="animation-delay:-1s" x="68" y="600" width="8" height="8"/><rect class="tw" style="animation-delay:-2s" x="674" y="560" width="8" height="8"/><rect class="tw" style="animation-delay:-.7s" x="690" y="600" width="8" height="8"/></g>
+</svg>
